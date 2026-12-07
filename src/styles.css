@@ -612,7 +612,7 @@ img {
 }
 .earlier li {
   display: grid;
-  grid-template-columns: 1.4fr 1fr auto;
+  grid-template-columns: 1fr auto;
   gap: 1rem;
   padding: 0.7rem 0;
   border-top: 1px solid var(--line);
@@ -738,12 +738,6 @@ img {
   .timeline li {
     grid-template-columns: 1fr;
     gap: 0.6rem;
-  }
-  .earlier li {
-    grid-template-columns: 1fr auto;
-  }
-  .earlier li .muted:nth-child(2) {
-    display: none;
   }
 }
 

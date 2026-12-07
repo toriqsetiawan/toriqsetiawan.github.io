@@ -80,8 +80,8 @@ export const experience = [
     period: { en: "May 2025 – Present", id: "Mei 2025 – Sekarang" },
     place: { en: "Mojokerto, Indonesia · On-site", id: "Mojokerto · On-site" },
     note: {
-      en: "Running a local footwear brand and building its website, ERP, production planning and marketplace chatbot in-house.",
-      id: "Menjalankan brand sepatu lokal sekaligus membangun website, ERP, perencanaan produksi, dan chatbot marketplace-nya sendiri.",
+      en: "Running a local footwear brand and building its website and internal systems in-house.",
+      id: "Menjalankan brand sepatu lokal sekaligus membangun website dan sistem internalnya sendiri.",
     },
   },
   {
@@ -91,8 +91,8 @@ export const experience = [
     period: { en: "Jul 2023 – May 2025", id: "Jul 2023 – Mei 2025" },
     place: { en: "Singapore · Remote", id: "Singapura · Remote" },
     note: {
-      en: "Digital learning and assessment platform for schools and tuition centres in Singapore. Node.js, PHP.",
-      id: "Platform belajar dan asesmen digital untuk sekolah dan tempat les di Singapura. Node.js, PHP.",
+      en: "Digital learning and assessment platform for schools and tuition centres in Singapore.",
+      id: "Platform belajar dan asesmen digital untuk sekolah dan tempat les di Singapura.",
     },
   },
   {
@@ -101,8 +101,8 @@ export const experience = [
     period: { en: "Aug 2019 – Jul 2023", id: "Agu 2019 – Jul 2023" },
     place: { en: "Prague, Czechia · Remote", id: "Praha, Ceko · Remote" },
     note: {
-      en: "Full-stack work across the product portfolio, including cloud infrastructure and DevOps.",
-      id: "Pengembangan full-stack untuk berbagai produk, termasuk infrastruktur cloud dan DevOps.",
+      en: "Full-stack development across the product portfolio.",
+      id: "Pengembangan full-stack untuk berbagai produk.",
     },
   },
   {
@@ -112,8 +112,8 @@ export const experience = [
     period: { en: "Aug 2019 – Sep 2022", id: "Agu 2019 – Sep 2022" },
     place: { en: "Portland, USA · Remote", id: "Portland, AS · Remote" },
     note: {
-      en: "One of the first developers. Built core architecture, data pipelines and analytics with Laravel, Livewire and ClickHouse.",
-      id: "Salah satu developer pertama. Membangun arsitektur inti, pipeline data, dan analitik dengan Laravel, Livewire, dan ClickHouse.",
+      en: "One of the first developers. Helped build the core platform, data pipelines and analytics.",
+      id: "Salah satu developer pertama. Ikut membangun platform inti, pipeline data, dan analitik.",
     },
   },
   {
@@ -122,8 +122,8 @@ export const experience = [
     period: { en: "Oct 2016 – Aug 2019", id: "Okt 2016 – Agu 2019" },
     place: { en: "Malang, Indonesia", id: "Malang" },
     note: {
-      en: "Built Telkomsel MyAds, a digital advertising platform with a microservice architecture.",
-      id: "Membangun Telkomsel MyAds, platform iklan digital dengan arsitektur microservice.",
+      en: "Built Telkomsel MyAds, a digital advertising platform, from the ground up.",
+      id: "Membangun Telkomsel MyAds, platform iklan digital, dari nol.",
     },
   },
   {
@@ -142,8 +142,8 @@ export const experience = [
     period: { en: "Aug 2014 – Jul 2015", id: "Agu 2014 – Jul 2015" },
     place: { en: "Malang, Indonesia", id: "Malang" },
     note: {
-      en: "E-commerce websites with CodeIgniter and PHP.",
-      id: "Website e-commerce dengan CodeIgniter dan PHP.",
+      en: "E-commerce websites for clients.",
+      id: "Website e-commerce untuk klien.",
     },
   },
 ];
@@ -154,10 +154,9 @@ export const projects = [
     url: "https://tosant.com",
     host: "tosant.com",
     image: "/projects/tosant.webp",
-    tags: ["React", "Supabase", "ERP"],
     what: {
-      en: "Brand website for a local footwear maker, with catalogue, affiliate program and admin panel. Behind it: stock ERP, production planning and a marketplace chatbot on self-hosted servers.",
-      id: "Website brand sepatu lokal dengan katalog, program affiliate, dan panel admin. Di belakangnya ada ERP stok, perencanaan produksi, dan chatbot marketplace di server sendiri.",
+      en: "Brand website for a local footwear maker, with catalogue, affiliate program and admin panel. Behind it: stock management, production planning and a marketplace chatbot.",
+      id: "Website brand sepatu lokal dengan katalog, program affiliate, dan panel admin. Di belakangnya ada sistem stok, perencanaan produksi, dan chatbot marketplace.",
     },
   },
   {
@@ -165,7 +164,6 @@ export const projects = [
     url: "https://cekprofit.com",
     host: "cekprofit.com",
     image: "/projects/cekprofit.webp",
-    tags: ["SaaS", "Subscriptions"],
     what: {
       en: "SaaS for Shopee and TikTok Shop sellers to see the real profit of every order, across multiple stores.",
       id: "SaaS untuk penjual Shopee dan TikTok Shop melihat profit bersih tiap pesanan, untuk banyak toko sekaligus.",
@@ -176,7 +174,6 @@ export const projects = [
     url: "https://explico.sg",
     host: "explico.sg",
     image: "/projects/explico.webp",
-    tags: ["EdTech", "PHP", "Node.js"],
     what: {
       en: "Digital learning and assessment platform for publishers, schools and tuition centres in Singapore, including PSLE and AEIS assessments.",
       id: "Platform belajar dan asesmen digital untuk penerbit, sekolah, dan tempat les di Singapura, termasuk asesmen PSLE dan AEIS.",
@@ -187,7 +184,6 @@ export const projects = [
     url: "https://mavistutorial.com",
     host: "mavistutorial.com",
     image: "/projects/mavis.webp",
-    tags: ["Website", "Singapore"],
     what: {
       en: "Website for one of Singapore's established tuition centres, with programmes from preschool to junior college across 17 locations.",
       id: "Website salah satu tempat les ternama di Singapura, dengan program dari prasekolah sampai junior college di 17 lokasi.",
@@ -198,7 +194,6 @@ export const projects = [
     url: "https://serpwatch.io",
     host: "serpwatch.io",
     image: "/projects/serpwatch.webp",
-    tags: ["Laravel", "Docker", "ClickHouse"],
     what: {
       en: "Rank tracker for SEO marketers and agencies. Joined as one of the first developers and helped build the core platform.",
       id: "Rank tracker untuk marketer SEO dan agensi. Bergabung sebagai salah satu developer pertama dan ikut membangun platform intinya.",
@@ -209,27 +204,26 @@ export const projects = [
     url: "https://myads.telkomsel.com",
     host: "myads.telkomsel.com",
     image: "/projects/myads.webp",
-    tags: ["Laravel", "Java", "Microservices"],
     what: {
-      en: "Telkomsel's digital ads platform, built from the ground up with microservices in Java and a Laravel web front end.",
-      id: "Platform iklan digital Telkomsel, dibangun dari nol dengan microservice Java dan web front end Laravel.",
+      en: "Telkomsel's digital advertising platform, built from the ground up.",
+      id: "Platform iklan digital Telkomsel, dibangun dari nol.",
     },
   },
 ];
 
 export const earlierProjects = [
-  { name: { en: "Affiliate website", id: "Website affiliate" }, year: "2015–2016", stack: "Laravel, Bootstrap" },
-  { name: { en: "Company profile website", id: "Website company profile" }, year: "2015–2016", stack: "Laravel, Bootstrap" },
-  { name: { en: "Marketplace website", id: "Website marketplace" }, year: "2015–2016", stack: "Laravel, Bootstrap" },
-  { name: { en: "Questionnaire website", id: "Website kuesioner" }, year: "2016", stack: "Laravel, Bootstrap" },
-  { name: { en: "E-commerce website", id: "Website e-commerce" }, year: "2014–2015", stack: "Laravel, Bootstrap" },
+  { name: { en: "Affiliate website", id: "Website affiliate" }, year: "2015–2016" },
+  { name: { en: "Company profile website", id: "Website company profile" }, year: "2015–2016" },
+  { name: { en: "Marketplace website", id: "Website marketplace" }, year: "2015–2016" },
+  { name: { en: "Questionnaire website", id: "Website kuesioner" }, year: "2016" },
+  { name: { en: "E-commerce website", id: "Website e-commerce" }, year: "2014–2015" },
 ];
 
 // Kutipan singkat dari rekomendasi LinkedIn, dalam bahasa aslinya.
 export const recommendations = [
   {
     quote:
-      "He was integral to building our initial technology architecture. He advised and worked extensively in Laravel, Livewire, data delivery pipelines and analytics databases.",
+      "He was integral to building our initial technology architecture.",
     name: "Josh Wardini",
     role: "Co-Founder, Athletics Index · worked together at SerpWatch",
   },

@@ -143,11 +143,6 @@ export function App() {
                   <img src={p.image} alt={p.name} loading="lazy" width={960} height={600} />
                 </a>
                 <div className="card-body">
-                  <ul className="tags">
-                    {p.tags.map((t) => (
-                      <li key={t}>{t}</li>
-                    ))}
-                  </ul>
                   <h3>{p.name}</h3>
                   <p className="muted">{p.what[lang]}</p>
                   <a className="card-link" href={p.url} target="_blank" rel="noopener noreferrer">
@@ -164,7 +159,6 @@ export function App() {
               {earlierProjects.map((e) => (
                 <li key={e.name.en}>
                   <span>{e.name[lang]}</span>
-                  <span className="muted">{e.stack}</span>
                   <span className="muted">{e.year}</span>
                 </li>
               ))}
