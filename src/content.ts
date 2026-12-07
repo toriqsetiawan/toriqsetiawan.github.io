@@ -6,23 +6,38 @@ export const projects = [
   {
     name: "Tosant",
     url: "https://tosant.com",
-    label: "tosant.com",
+    label: "Kunjungi tosant.com",
+    image: "/projects/tosant.webp",
+    tags: ["Website brand", "Panel admin", "Affiliate"],
     what: "Website brand sepatu dan sandal lokal, lengkap dengan katalog, program affiliate, dan panel admin.",
-    also: "Di belakangnya: ERP stok, PPIC produksi, dan chatbot marketplace yang berjalan di server sendiri.",
+    also: "Di belakangnya ada ERP stok, PPIC produksi, dan chatbot marketplace yang berjalan di server sendiri.",
   },
   {
     name: "CekProfit",
     url: "https://app.cekprofit.com",
-    label: "app.cekprofit.com",
+    label: "Kunjungi CekProfit",
+    image: "/projects/cekprofit.webp",
+    tags: ["SaaS", "Langganan", "Laporan"],
     what: "Aplikasi SaaS untuk penjual marketplace menghitung profit bersih per pesanan.",
     also: "Langganan berbayar, multi-toko, dan laporan otomatis.",
   },
 ];
 
 export const skills = [
-  { group: "Tampilan", items: ["HTML", "CSS & Sass", "JavaScript", "React", "Tailwind", "Bootstrap"] },
-  { group: "Aplikasi", items: ["Laravel", "Livewire & Alpine.js", "CodeIgniter", "Node.js"] },
-  { group: "Server", items: ["Linux", "Apache", "MySQL", "Proxmox", "CI/CD"] },
+  "HTML & CSS",
+  "JavaScript",
+  "React",
+  "Tailwind",
+  "Laravel",
+  "Livewire",
+  "Alpine.js",
+  "CodeIgniter",
+  "Node.js",
+  "MySQL",
+  "MongoDB",
+  "Linux",
+  "Proxmox",
+  "CI/CD",
 ];
 
 export const steps = [
