@@ -11,7 +11,9 @@ Options -Indexes
   RewriteCond %{HTTP_HOST} ^www\.toriqbagus\.com$ [NC]
   RewriteRule ^ https://toriqbagus.com%{REQUEST_URI} [L,R=301]
   # Old WordPress URLs -> home
-  RewriteRule ^(about|testimonials|blog|hire-me)/?$ /#$1 [NE,L,R=301]
+  RewriteRule ^about/?$ /#tentang [NE,L,R=301]
+  RewriteRule ^hire-me/?$ /#kontak [NE,L,R=301]
+  RewriteRule ^(testimonials|blog)/?$ / [L,R=301]
   RewriteRule ^(wp-admin|wp-login\.php|wp-content|wp-includes|xmlrpc\.php) - [F,L]
   RewriteRule \.(php|phtml|phar)$ - [F,L]
   RewriteCond %{REQUEST_FILENAME} !-f
