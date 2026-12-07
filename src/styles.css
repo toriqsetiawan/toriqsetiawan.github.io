@@ -1,0 +1,383 @@
+/*
+  Token
+  bata   #8F3A22  bata merah Trowulan (aksen utama, satu-satunya warna kuat)
+  tanah  #2B1D18  teks
+  kapur  #F1EEEA  latar (putih kapur, sedikit dingin)
+  andesit #6E6B66 teks sekunder
+  nat    #D9D3CC  garis nat / pembatas
+  lumut  #3F5A3C  fokus keyboard
+*/
+:root {
+  --bata: #8f3a22;
+  --tanah: #2b1d18;
+  --kapur: #f1eeea;
+  --andesit: #6e6b66;
+  --nat: #d9d3cc;
+  --lumut: #3f5a3c;
+  --font: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --pad: clamp(1.25rem, 5vw, 4rem);
+  --max: 72rem;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--kapur);
+  color: var(--tanah);
+  font-family: var(--font);
+  font-size: 1.125rem;
+  line-height: 1.55;
+  font-variation-settings: "wdth" 100;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0;
+  max-width: 36em;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--lumut);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  background: var(--tanah);
+  color: var(--kapur);
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+.skip:focus {
+  left: 0.5rem;
+}
+
+/* Header */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.25rem var(--pad);
+}
+.mark {
+  font-weight: 800;
+  font-size: 1.25rem;
+  text-decoration: none;
+  letter-spacing: -0.03em;
+}
+.top nav {
+  display: flex;
+  gap: clamp(0.75rem, 2.5vw, 1.75rem);
+  font-size: 1rem;
+}
+.top nav a {
+  text-decoration: none;
+}
+.top nav a:hover {
+  color: var(--bata);
+}
+.top .nav-cta {
+  color: var(--bata);
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 5rem) var(--pad) 0;
+}
+.hero h1 {
+  font-size: clamp(3rem, 11vw, 8.5rem);
+  font-weight: 800;
+  font-variation-settings: "wdth" 82;
+  letter-spacing: -0.045em;
+  line-height: 0.9;
+}
+.hero h1 span {
+  display: block;
+}
+/* Baris kedua digeser setengah bata, seperti susunan bata yang selang-seling. */
+.hero h1 .indent {
+  padding-left: 0.9em;
+  color: var(--bata);
+}
+.lede {
+  margin-top: 2rem;
+  font-size: clamp(1.125rem, 2vw, 1.35rem);
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  background: var(--bata);
+  color: var(--kapur);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 3px;
+  border: 2px solid var(--bata);
+}
+.button:hover {
+  background: var(--tanah);
+  border-color: var(--tanah);
+}
+.button.ghost {
+  background: transparent;
+  color: var(--tanah);
+  border-color: var(--tanah);
+}
+.button.ghost:hover {
+  background: var(--tanah);
+  color: var(--kapur);
+}
+
+/* Dinding bata */
+.wall {
+  margin: clamp(3rem, 8vw, 5rem) calc(var(--pad) * -1) 0;
+  overflow: hidden;
+  display: grid;
+  gap: 5px;
+  background: var(--nat);
+  padding-block: 5px;
+}
+.course {
+  display: flex;
+  gap: 5px;
+  margin-left: -1.5rem;
+}
+.course.offset {
+  margin-left: -5rem;
+}
+.brick {
+  flex: 0 0 7rem;
+  height: 2.1rem;
+  border-radius: 1px;
+  background: var(--bata);
+  animation: lay 0.35s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  animation-delay: calc(var(--i) * 14ms);
+}
+.tone-1 { background: #9c4429; }
+.tone-2 { background: #833420; }
+.tone-3 { background: #a24c30; }
+.tone-4 { background: #7a2f1c; }
+
+@keyframes lay {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .brick {
+    animation: none;
+  }
+}
+
+/* Bagian isi */
+.block {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(4rem, 10vw, 7rem) var(--pad) 0;
+}
+.block h2,
+.contact h2 {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  font-variation-settings: "wdth" 88;
+  margin-bottom: 2.5rem;
+}
+.block h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+.muted {
+  color: var(--andesit);
+  margin-top: 0.5rem;
+}
+
+.projects {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 3rem;
+}
+.projects li {
+  border-top: 5px solid var(--bata);
+  padding-top: 1.25rem;
+}
+.projects a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--bata);
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+.about h2 {
+  margin-bottom: 1.5rem;
+}
+blockquote {
+  margin: 2rem 0 0;
+  padding-left: 1.25rem;
+  border-left: 5px solid var(--bata);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.3;
+  max-width: 22em;
+}
+.skills {
+  margin: 0;
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+.skills div {
+  border-bottom: 1px solid var(--nat);
+  padding-bottom: 1.25rem;
+}
+.skills dt {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+.skills dd {
+  margin: 0;
+  color: var(--andesit);
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 2.5rem 2rem;
+}
+.steps li {
+  counter-increment: step;
+}
+.steps li::before {
+  content: counter(step);
+  display: block;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--bata);
+  margin-bottom: 1rem;
+  font-variation-settings: "wdth" 75;
+}
+.steps p {
+  color: var(--andesit);
+}
+
+.contact {
+  max-width: var(--max);
+  margin: clamp(5rem, 12vw, 8rem) auto 0;
+  padding: clamp(3rem, 7vw, 5rem) var(--pad);
+  background: var(--tanah);
+  color: var(--kapur);
+}
+.contact h2 {
+  margin-bottom: 1rem;
+  max-width: 14em;
+}
+.contact p {
+  color: var(--nat);
+}
+.email {
+  display: inline-block;
+  margin-top: 2rem;
+  font-size: clamp(1.4rem, 4.5vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--kapur);
+  text-decoration-color: var(--bata);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 8px;
+  word-break: break-all;
+}
+.email:hover {
+  color: #e9b9a6;
+}
+.contact :focus-visible {
+  outline-color: var(--kapur);
+}
+
+.foot {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 2rem var(--pad) 3rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: var(--andesit);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 720px) {
+  .top nav a:not(.nav-cta) {
+    display: none;
+  }
+  .about {
+    grid-template-columns: 1fr;
+  }
+  .brick {
+    flex-basis: 5rem;
+    height: 1.6rem;
+  }
+  .course {
+    margin-left: -1rem;
+  }
+  .course.offset {
+    margin-left: -3.5rem;
+  }
+}
